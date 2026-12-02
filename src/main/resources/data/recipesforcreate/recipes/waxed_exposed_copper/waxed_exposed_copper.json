@@ -2,7 +2,7 @@
   "type": "create:cutting",
   "ingredients": [
     {
-      "tag": "chipped:waxed_exposed_copper"
+      "tag": "chipped:waxed_exposed_copper_block"
     }
   ],
   "processingTime": 1,

@@ -2,7 +2,7 @@
   "type": "create:cutting",
   "ingredients": [
     {
-      "item": "minecraft:chipped:big_lantern"
+      "item": "chipped:big_lantern"
     }
   ],
   "processingTime": 1,

@@ -41,14 +41,14 @@ side = "BOTH"
 
 [[dependencies."${mod_id}"]]
 modId= "create"
-mandatory= true
+type= "required"
 versionRange= "[6.0.0,)"
 ordering= "NONE"
 side= "BOTH"
 
 [[dependencies."${mod_id}"]]
 modId= "chipped"
-mandatory= true
+type= "required"
 versionRange= "[4.0.0,)"
 ordering= "NONE"
 side= "BOTH"
